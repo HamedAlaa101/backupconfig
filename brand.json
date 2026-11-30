@@ -3,7 +3,7 @@
   "schema_version": 1,
   "app": {
     "name_ar": "نور",
-    "name_en": "noor",
+    "name_en": "Tawasol",
     "launcher_label": "نور",
     "tagline_ar": "جسر بين ابن الهيثم وMoodle",
     "android_application_id": "com.obour.portal",
@@ -14,7 +14,7 @@
     "name_ar": "معاهد العبور",
     "name_short_ar": "العبور",
     "support_email": "hamedalaa101@gmail.com",
-    "support_phone": "",
+    "support_phone": "01092526480",
     "consent_statement_ar": "يسجّل التطبيق الدخول إلى بوابة الطالب نيابةً عنك، وذلك بعلم إدارة المعهد."
   },
   "assistant": {
@@ -39,14 +39,16 @@
     "terms_path": "/policy/terms"
   },
   "web_card_allowed_domains": [
-    "oi.edu.eg",
     "elearning.oi.edu.eg",
+    "noorapi.duckdns.org",
+    "oi.edu.eg",
     "student.oi.edu.eg"
   ],
   "card_send_fields_whitelist": [
+    "class_name",
     "student_code",
     "student_name",
-    "class_name"
+    "web_ticket"
   ],
   "theme": {
     "light": {
@@ -85,7 +87,7 @@
     "font_family": "Readex Pro"
   },
   "features": {
-    "assistant_enabled": true,
+    "assistant_enabled": false,
     "attendance_enabled": true,
     "exams_enabled": true,
     "pdf_tools_enabled": true,
@@ -101,5 +103,8 @@
     "controller_ar": "إدارة المعهد",
     "retention_ar": "تُحفَظ بيانات الحساب ما دام الطالب مقيدًا، ويمكنه طلب حذفها من داخل التطبيق في أي وقت. سجلات الحضور تحتفظ بها إدارة المعهد بدون ربطها باسم الطالب بعد الحذف.",
     "updated_ar": "2026"
-  }
+  },
+  "web_ticket_hosts": [
+    "noorapi.duckdns.org"
+  ]
 }
